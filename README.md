@@ -22,7 +22,3 @@ HTML5 for structure
 CSS3 for styling and animations
 
 JavaScript for interactivity
-
-🚀 Live Demo
-
-🔗 View Coffee Website
